@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>留白之間 Between Us</title>
+<meta name="description" content="留白之間是給 18–30 歲大學生與初入職場者的人際邊界與情緒內耗內容平台：情境文章、塔羅自我探索、拒絕話術工具箱與免費練習卡。">
+<!-- Google Analytics 4：把 G-XXXXXXXXXX 換成你的評估 ID（共兩處） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"留白之間 Between Us","description":"結合塔羅自我探索的人際邊界與情緒內耗數位內容平台","slogan":"抽一張牌，聽聽自己真正的聲音。"},
+{"@type":"WebSite","name":"留白之間 Between Us","inLanguage":"zh-Hant-TW"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"為什麼別人沒回訊息，我就開始胡思亂想？","acceptedAnswer":{"@type":"Answer","text":"因為大腦面對不確定時，會自動用過去經驗補上最壞的解釋。已讀不回多半和對方的狀態有關，不等於你做錯了什麼。先分開「事實」與「猜測」，再決定要不要追問。"}},
+{"@type":"Question","name":"不想幫忙，怎麼拒絕才不會一直愧疚？","acceptedAnswer":{"@type":"Answer","text":"愧疚感代表你在乎關係，不代表拒絕是錯的。用「肯定對方＋說明限制＋提供替代」三段式句型，例如：「謝謝你想到我，這週我真的排不出時間，下週二之後可以幫你看一部分。」"}},
+{"@type":"Question","name":"塔羅在留白之間是用來預測未來的嗎？","acceptedAnswer":{"@type":"Answer","text":"不是。留白之間把塔羅當作象徵式的提問工具，幫助你整理感受與需求，不做預言，也不取代專業心理協助。"}}]}
+]}
+</script>
+<style>
+/* VOICE: 溫柔、安靜、留有呼吸的空間；像一位不急著給答案的朋友
+   IDEA: 一本夾著塔羅牌的反思手帳——每一頁都留白，讓使用者寫下自己的話
+   PICTURE: 深綠夜空中的月亮與一張發芽的牌卡（期中提案的品牌主視覺）
+   COLOUR and TYPE: 米白紙張＋深松綠為主，薰衣草紫輔助，金色點綴；Noto Serif TC 標題＋Noto Sans TC 內文
+   LAYOUT: 全寬色帶分段；首頁→內容專區→塔羅體驗→工具箱→練習卡→電子報→頁尾 */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f1e7,#16201c);--paper:light-dark(#fffdf8,#1f2b26);--ink:light-dark(#24332c,#ece6d9);
+--muted:light-dark(#5d6a62,#aab5ad);--green:light-dark(#2f4a3f,#a9c8b6);--deep:light-dark(#2f4a3f,#0f1714);
+--sage:light-dark(#e3ebe4,#243530);--lav:light-dark(#ebe5f5,#2c2840);--plum:light-dark(#62538c,#c7b9ea);
+--gold:light-dark(#a8834a,#d9ba82);--line:light-dark(#e4dccd,#33423b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif TC",serif;line-height:1.25;text-wrap:balance;margin:0 0 .5em;color:var(--green)}
+h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:19px}
+p{margin:0 0 1em}a{color:var(--plum)}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.in{max-width:1180px;margin:0 auto}
+.lede{color:var(--muted);max-width:640px;font-size:17px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+button,input,textarea,select{font:inherit;color:inherit}
+.btn{min-height:44px;padding:10px 22px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:var(--bg);cursor:pointer;font-weight:500;text-decoration:none;display:inline-flex;align-items:center}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn:focus-visible,.chip:focus-visible,.dcard:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.chip{min-height:40px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:var(--bg)}
+.tag{font-size:13px;color:var(--plum);font-weight:500}
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font-family:"Noto Serif TC",serif;font-weight:700;font-size:20px;color:var(--green);text-decoration:none}
+.logo small{font:500 13px "Noto Sans TC";color:var(--muted);margin-left:6px}
+.links{display:flex;gap:18px;margin-left:auto;overflow-x:auto}.links a{color:var(--ink);text-decoration:none;white-space:nowrap;font-size:15px;flex:none}
+.hero{background:var(--deep);color:#f3eee3;position:relative;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;min-height:min(70vh,560px)}
+.hero h1{color:#f3eee3;font-size:clamp(40px,6vw,64px);line-height:1.08;margin-bottom:12px}
+.hero .en{font:500 20px "Noto Serif TC",serif;color:#cfc4e8;margin-bottom:24px}
+.hero p{color:#d5ddd6;font-size:18px;max-width:520px}
+.hero .btn{background:#e9dfc8;color:#22372e;border-color:#e9dfc8}.hero .btn.ghost{background:transparent;color:#e9dfc8}
+.art{position:relative;aspect-ratio:1/1;max-height:520px;width:100%}.art svg{width:100%;height:100%}
+.float{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.float,.flip-in{animation:none!important}html{scroll-behavior:auto}}
+.zones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.zone{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;color:var(--ink);display:block}
+.zone h3{margin-bottom:6px}.zone p{color:var(--muted);font-size:15px;margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:24px 0}
+.search{flex:1 1 260px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--paper);padding:8px 18px;font-size:16px}
+.arts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.art-c{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:8px}
+.art-c h3{font-size:18px;margin:0}.art-c p{color:var(--muted);font-size:15px;margin:0}
+.art-c .meta{margin-top:auto;font-size:13px;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+.tarot{background:var(--lav)}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0 28px;padding:0;list-style:none}
+.steps li{font-size:14px;padding:6px 14px;border-radius:999px;background:var(--paper);color:var(--muted)}
+.steps li.on{background:var(--plum);color:var(--bg)}.steps li.done{color:var(--plum)}
+.stage{background:var(--paper);border-radius:24px;padding:clamp(20px,4vw,40px);min-height:420px}
+.deck{display:flex;justify-content:center;gap:clamp(6px,2vw,18px);flex-wrap:wrap;padding:20px 0}
+.dcard{width:clamp(88px,14vw,128px);aspect-ratio:2/3.2;border-radius:14px;border:0;cursor:pointer;background:var(--deep);padding:0;transition:transform .25s;box-shadow:0 8px 20px rgb(0 0 0/.15)}
+.dcard:hover{transform:translateY(-8px)}.dcard svg{width:100%;height:100%}
+.result{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:32px;align-items:start}
+.face{aspect-ratio:2/3.2;border-radius:16px;background:#f4ecdc;border:6px solid #2f4a3f;display:grid;place-items:center;padding:12px;text-align:center;color:#2f4a3f}
+.face>div{width:100%}.face svg{width:70%;display:block;margin:0 auto 8px}.face b{font:700 20px "Noto Serif TC",serif}.face small{display:block;font-size:13px;color:#6a5a92}
+.flip-in{animation:fi .6s ease}@keyframes fi{from{transform:rotateY(90deg)}}
+.q{background:var(--sage);border-radius:14px;padding:16px 18px;margin:14px 0}
+textarea{width:100%;min-height:96px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:12px;font-size:16px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.note{font-size:13px;color:var(--muted)}
+.tools{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:28px}
+.side{display:flex;flex-direction:column;gap:8px}
+.script{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:14px}
+.script h3{font-size:17px}.say{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px dashed var(--line)}
+.say span{flex:1}.say em{font-style:normal;font-size:13px;color:var(--gold);flex:none;width:3.5em}
+.copy{flex:none;min-height:36px;border-radius:999px;border:1px solid var(--line);background:transparent;padding:4px 12px;cursor:pointer;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pcard{background:var(--paper);border-radius:18px;border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:10px}
+.pcard .ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:var(--sage)}
+.news{background:var(--deep);color:#e9e3d6}.news h2{color:#f3eee3}.news p{color:#c9d3cc}
+.news form{display:flex;gap:10px;flex-wrap:wrap;max-width:560px}
+.news input{flex:1 1 240px;min-height:48px;border-radius:999px;border:0;padding:8px 20px;font-size:16px;background:#f6f1e7;color:#24332c}
+.news .btn{background:#e9dfc8;color:#22372e;border-color:#e9dfc8}
+footer{padding:40px max(5vw,16px);font-size:14px;color:var(--muted)}
+footer .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+footer h3{font-size:16px}
+dialog{border:0;border-radius:22px;padding:0;max-width:760px;width:calc(100% - 24px);background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:rgb(15 23 20/.55)}
+.dlg{padding:clamp(22px,4vw,40px);max-height:86vh;overflow:auto}
+.x{float:right;min-height:40px;min-width:40px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer}
+.answer{background:var(--sage);border-radius:14px;padding:16px 18px;margin:16px 0}
+.answer b{display:block;font-size:13px;color:var(--green)}
+details.faq{border-top:1px solid var(--line);padding:12px 0}details.faq summary{cursor:pointer;font-weight:500}
+.log{margin-top:16px;font-size:13px}.log ol{max-height:160px;overflow:auto;padding-left:20px;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--green);color:var(--bg);padding:10px 20px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
+.toast.on{opacity:1}
+@media(max-width:900px){.zones{grid-template-columns:repeat(2,minmax(0,1fr))}.arts,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.tools{grid-template-columns:1fr}.side{flex-direction:row;flex-wrap:wrap}}
+@media(max-width:600px){.hero .in{grid-template-columns:1fr;min-height:0;gap:8px}.art{max-height:280px;order:-1}.zones,.arts,.cards,footer .in{grid-template-columns:1fr}.result{grid-template-columns:1fr}.face{max-width:200px;margin:0 auto}.links{width:100%;margin:0}}
+/* 塔羅：夜空舞台、洗牌扇形、牌位與翻牌 */
+.tarot{background:radial-gradient(ellipse 70% 60% at 78% 0%,#3b3462 0%,transparent 70%),radial-gradient(ellipse 50% 50% at 0% 100%,#24433a 0%,transparent 70%),linear-gradient(180deg,#14201b,#1b2533);color:#efe9dc;position:relative;overflow:hidden}
+.tarot::before,.tarot::after{content:"";position:absolute;inset:0;pointer-events:none;background-repeat:repeat;background-size:420px 300px}
+.tarot::before{background-image:radial-gradient(1.6px 1.6px at 30px 40px,#f3e6c0 50%,transparent 52%),radial-gradient(1.2px 1.2px at 150px 120px,#fff 50%,transparent 52%),radial-gradient(1.4px 1.4px at 260px 60px,#e3c88f 50%,transparent 52%),radial-gradient(1px 1px at 360px 200px,#fff 50%,transparent 52%),radial-gradient(1.6px 1.6px at 90px 250px,#cfc4e8 50%,transparent 52%);opacity:.8;animation:tw 4s ease-in-out infinite alternate}
+.tarot::after{background-image:radial-gradient(1.2px 1.2px at 210px 170px,#fff 50%,transparent 52%),radial-gradient(1.4px 1.4px at 330px 20px,#f3e6c0 50%,transparent 52%),radial-gradient(1px 1px at 60px 150px,#cfc4e8 50%,transparent 52%);background-position:120px 80px;opacity:.4;animation:tw 6s ease-in-out infinite alternate-reverse}
+@keyframes tw{to{opacity:.25}}
+.tarot .in{position:relative;z-index:1}
+.tarot h2{color:#f3eee3}.tarot .lede{color:#c9d2cb}
+.tarot .steps li{background:rgb(255 255 255/.08);color:#b9c4bc}
+.tarot .steps li.on{background:#e3c88f;color:#1f2a26}.tarot .steps li.done{color:#e3c88f}
+.tarot .stage{transition:background .4s;color:var(--ink)}.tarot .stage.draw{color:#efe9dc}
+.stage.draw{background:transparent;padding:8px 0 0;text-align:center}
+.stage.draw h3{color:#f3eee3}.stage.draw .note{color:#c9d2cb}
+.lbl{display:block;margin:14px 0 8px;font-weight:500}
+.chip.ex{font-size:14px;text-align:left}
+.spreads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.spread{text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:16px;padding:16px 18px;cursor:pointer;display:flex;flex-direction:column;gap:6px;min-height:44px}
+.spread span:not(.mini-backs){font-size:14px;color:var(--muted)}
+.spread[aria-pressed=true]{border-color:var(--plum);box-shadow:0 0 0 3px color-mix(in srgb,var(--plum) 25%,transparent)}
+.mini-backs{display:flex;gap:4px;height:46px}.mini-backs svg{height:100%;width:auto}
+.fan{--cw:clamp(54px,8.6vw,96px);position:relative;height:calc(var(--cw)*2.35 + 30px);max-width:920px;margin:12px auto 0}
+.fc{position:absolute;left:50%;top:10px;width:var(--cw);aspect-ratio:200/320;margin-left:calc(var(--cw)/-2);border:0;padding:0;background:none;cursor:pointer;border-radius:10px;transform-origin:50% 270%;transform:rotate(var(--r));transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .35s,translate .2s}
+.fc svg{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 10px rgb(0 0 0/.4))}
+.fc:not(:disabled):hover,.fc:focus-visible{translate:0 -16px}
+.fc:disabled{cursor:default}
+.fc:focus-visible{outline:3px solid #e3c88f;outline-offset:2px}
+.fan.stack .fc{transform:translate(var(--sx),calc(var(--sy) + var(--cw)*.5)) rotate(var(--sr));transition-duration:.45s}
+.fc.gone{opacity:0;translate:0 -50px;pointer-events:none}
+.hint{color:#e3c88f;font-weight:500;margin:4px 0 0;min-height:1.7em}.hint.small{font-weight:400;font-size:13px;color:#b9c4bc;margin-top:14px}
+.slots{display:flex;justify-content:center;gap:clamp(10px,3vw,28px);margin:16px 0 18px}
+.slot{width:clamp(96px,15vw,140px);color:#c9d2cb;font-size:14px;line-height:1.4}
+.box{aspect-ratio:200/320;border:1.5px dashed rgb(227 200 143/.5);border-radius:12px;margin-bottom:8px;perspective:900px;position:relative;transition:border-color .3s,box-shadow .3s}
+.box.next{border-color:#e3c88f;box-shadow:0 0 0 5px rgb(227 200 143/.14),0 0 30px rgb(227 200 143/.18)}
+.flip{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,.7,.2,1);animation:land .45s ease}
+@keyframes land{from{transform:translateY(-40px) scale(.9);opacity:0}}
+.flip.on{transform:rotateY(180deg)}
+.flip>div{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip .fr{transform:rotateY(180deg)}
+.flip svg,.tcard svg{width:100%;height:auto;display:block}
+.btn.gold{background:#e3c88f;border-color:#e3c88f;color:#1f2a26}
+.tcard{filter:drop-shadow(0 10px 18px rgb(0 0 0/.18))}
+.tcard.big{max-width:240px;animation:fi .6s ease}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,3vw,28px);max-width:560px;margin:0 auto 24px}
+.trio figure{margin:0;text-align:center;font-size:14px;color:var(--muted)}.trio figcaption{margin-top:8px}
+.reading{max-width:760px;margin:0 auto}
+.pos{padding:14px 0;border-bottom:1px dashed var(--line)}.pos:first-child{padding-top:0}
+@media(max-width:600px){.spreads{grid-template-columns:1fr}.tcard.big{max-width:200px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){.tarot::before,.tarot::after,.flip{animation:none}.fc,.flip{transition:none}}
+</style>
+</head>
+<body>
+<nav class="top"><div class="in">
+<a class="logo" href="#home">留白之間<small>Between Us</small></a>
+<div class="links"><a href="#articles">內容專欄</a><a href="#tarot">每日塔羅</a><a href="#toolbox">拒絕話術</a><a href="#practice">免費練習卡</a><a href="#newsletter">電子報</a></div>
+</div></nav>
+
+<header class="hero band" id="home"><div class="in">
+<div>
+<h1>留白之間</h1>
+<div class="en">Between Us</div>
+<p>給容易想太多、不好意思拒絕的你。抽一張牌，聽聽自己真正的聲音，再帶走一個今天就能做的小練習。</p>
+<div class="row"><a class="btn" href="#tarot" role="button">開始抽牌</a><a class="btn ghost" href="#articles" role="button">找我的情境</a></div>
+</div>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 400 400">
+<defs><radialGradient id="glow"><stop offset="0" stop-color="#cfc4e8" stop-opacity=".45"/><stop offset="1" stop-color="#cfc4e8" stop-opacity="0"/></radialGradient></defs>
+<circle cx="230" cy="150" r="170" fill="url(#glow)"/>
+<path d="M265 40a110 110 0 1 0 60 170 90 90 0 1 1-60-170z" fill="#cfc4e8" opacity=".85"/>
+<g fill="#e3c88f"><path d="M80 70l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/><path d="M340 260l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><circle cx="60" cy="230" r="4"/><circle cx="350" cy="120" r="3"/><circle cx="110" cy="330" r="3"/></g>
+<g class="float"><rect x="128" y="108" width="150" height="230" rx="16" fill="#22372e" transform="rotate(-4 203 223)"/>
+<rect x="138" y="116" width="134" height="214" rx="12" fill="#f3ebda" transform="rotate(-4 203 223)"/>
+<g transform="rotate(-4 203 223)"><path d="M218 160a24 24 0 1 0 0 40 20 20 0 1 1 0-40z" fill="#c9a86a"/>
+<path d="M205 300c0-40 2-60 0-90" stroke="#5c7f6d" stroke-width="3" fill="none"/>
+<ellipse cx="188" cy="245" rx="14" ry="6" fill="#8fae9c" transform="rotate(-30 188 245)"/><ellipse cx="222" cy="232" rx="14" ry="6" fill="#8fae9c" transform="rotate(30 222 232)"/><ellipse cx="190" cy="275" rx="12" ry="5" fill="#8fae9c" transform="rotate(-25 190 275)"/></g></g>
+</svg></div>
+</div></header>
+
+<section class="band" id="zones"><div class="in">
+<h2>四個專區，從理解情緒走到願意行動</h2>
+<p class="lede">先找到和你一樣的情境，再透過塔羅提問看見自己的需要，最後帶走一個小練習。</p>
+<div class="zones">
+<a class="zone" href="#articles" data-cat="情緒內耗研究所"><span class="tag">過度思考・訊息焦慮・自我懷疑</span><h3>情緒內耗研究所</h3><p>幫你為卡住的感受命名，知道自己不是想太多的怪人。</p></a>
+<a class="zone" href="#articles" data-cat="人際邊界練習室"><span class="tag">拒絕・表達需求・溝通界線</span><h3>人際邊界練習室</h3><p>提供可以直接套用的句型，把「不好意思」換成清楚又尊重的話。</p></a>
+<a class="zone" href="#tarot"><span class="tag">每日抽牌・象徵解讀・反思提問</span><h3>每日塔羅・內在對話</h3><p>把閱讀變成主動探索：一張牌、一個問題、一個小行動。</p></a>
+<a class="zone" href="#practice"><span class="tag">情緒紀錄・界線練習卡・反思日記</span><h3>留給自己的練習</h3><p>免費練習卡，讓覺察延伸成每天的小習慣。</p></a>
+</div></div></section>
+
+<section class="band" id="articles" style="padding-top:0"><div class="in">
+<h2>你現在卡在哪一種關係裡？</h2>
+<p class="lede">依照朋友、同事、伴侶、家人等情境找文章；每篇都先給你一段簡短回答，再慢慢說明。</p>
+<div class="filters" id="rels"></div>
+<div class="filters" style="margin-top:-8px"><input class="search" id="q" type="search" placeholder="搜尋：已讀不回、拒絕、愧疚、下班訊息…" aria-label="搜尋文章"></div>
+<div class="arts" id="artList"></div>
+</div></section>
+
+<section class="band tarot" id="tarot"><div class="in">
+<h2>每日塔羅・內在對話</h2>
+<p class="lede">這裡的塔羅不預測未來，而是一面鏡子：洗牌、抽牌、翻牌，讓象徵陪你提出一個好問題。</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="tcPaper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#faf4e6"/><stop offset="1" stop-color="#eee1c5"/></linearGradient><radialGradient id="tcGlow"><stop offset="0" stop-color="#fff8e4"/><stop offset=".7" stop-color="#f6e7c4" stop-opacity=".6"/><stop offset="1" stop-color="#f6e7c4" stop-opacity="0"/></radialGradient><linearGradient id="cbBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c4a3d"/><stop offset="1" stop-color="#1a2a2e"/></linearGradient></defs></svg>
+<ol class="steps" id="steps"></ol>
+<div class="stage" id="stage" aria-live="polite"></div>
+</div></section>
+
+<section class="band" id="toolbox"><div class="in">
+<h2>拒絕話術工具箱</h2>
+<p class="lede">三段式說法：先肯定對方，再說清楚自己的限制，最後提供你做得到的替代方案。每個情境都有溫和版與堅定版。</p>
+<div class="tools"><div class="side" id="relTabs" role="tablist"></div><div id="scripts"></div></div>
+</div></section>
+
+<section class="band" id="practice" style="background:var(--sage)"><div class="in">
+<h2>留給自己的練習</h2>
+<p class="lede">三張免費練習卡，填完就是你自己的情緒地圖。</p>
+<div class="cards" id="pcards"></div>
+</div></section>
+
+<section class="band news" id="newsletter"><div class="in">
+<h2>每週一個反思問題，寄到你的信箱</h2>
+<p>每週四晚上寄出：一個反思提問、一篇實用文章、一個小練習提醒。隨時可以取消。</p>
+<form id="sub"><input type="email" id="email" required placeholder="你的 Email" aria-label="Email"><button class="btn" type="submit">免費訂閱</button></form>
+<p class="note" id="subMsg" style="color:#c9d3cc;margin-top:12px">訂閱即可下載完整版練習卡。本站使用 Google Analytics 統計匿名使用情形；Email 不會被傳送到分析工具。原型展示：不會真的寄出或儲存 Email。</p>
+</div></section>
+
+<footer><div class="in">
+<div><h3>關於留白之間</h3><p>數位內容行銷課程期末作品（張若安、曾咨語、林以婷）。本站內容是自我照顧的參考，不取代專業心理諮商或醫療。</p></div>
+<div><h3>需要更多支持時</h3><p>安心專線 1925（24 小時）<br>生命線 1995<br>張老師專線 1980</p></div>
+<div><h3>網站資訊</h3><p>聯絡我們・隱私權政策<br>原型展示版，2026 年 12 月</p>
+<details class="log"><summary>原型：成效追蹤事件紀錄</summary><ol id="log"><li>尚無事件，試著抽一張牌。</li></ol></details></div>
+</div></footer>
+
+<dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)};
+const events=[];
+const GA={'情境篩選':'filter_relationship','閱讀文章':'read_article','文章導流':'article_cta','塔羅開始':'tarot_start','塔羅完成（閱讀結果）':'tarot_complete','反思完成':'reflection_complete','點擊反思工具':'tool_click','分享':'share','工具箱切換':'toolbox_switch','複製話術':'copy_script','開啟練習卡':'open_practice_card','電子報訂閱':'newsletter_signup'};
+const track=(name,detail)=>{try{if(window.gtag&&GA[name])gtag('event',GA[name],detail?{label:String(detail)}:{})}catch(e){}events.push(name+(detail?'｜'+detail:''));$('#log').innerHTML=events.map(e=>'<li>'+esc(e)+'</li>').join('')};
+
+const RELS=['全部','朋友','同事','伴侶','家人','自己'];
+const ARTS=[
+{id:'message-anxiety',cat:'情緒內耗研究所',rel:['朋友','伴侶'],t:'為什麼別人沒回訊息，我就開始胡思亂想？',min:6,
+a:'因為大腦面對不確定時，會自動用過去的經驗補上最壞的解釋。已讀不回多半和對方當下的狀態有關，不等於你做錯了什麼。先把「事實」和「猜測」分開，再決定要不要追問。',
+s:[['這不是你太敏感','人類天生不喜歡資訊空白。當訊息停在「已讀」，大腦會急著找原因，而最快浮現的往往是「是不是我說錯話」。這種自動化的推論叫做「災難化思考」，在重視關係的人身上特別常見。'],
+['先做一張事實／猜測對照','事實：對方下午三點讀了訊息，還沒回。猜測：他覺得我很煩、他在生氣。寫下來之後你會發現，讓你難受的大多是右邊那一欄。'],
+['給自己一個等待的期限','和自己約好：「如果到明天中午還沒回，我再輕鬆問一句。」在那之前，把注意力放回自己的事情上。期限能把無止盡的等待，變成有邊界的等待。'],
+['需要的話，直接但溫和地問','可以這樣說：「剛剛傳的事情不急，你有空再回我就好。」這句話同時照顧了你的需要，也沒有給對方壓力。']],
+f:[['已讀不回代表對方不在乎我嗎？','不一定。忙碌、疲累、還沒想好怎麼回，都很常見。真正能判斷關係的是長期的互動模式，而不是一則訊息。'],['一直忍不住看手機怎麼辦？','試著把通知關掉 30 分鐘，或把手機放到另一個房間，先做一件需要雙手的事。']]},
+{id:'say-no-guilt',cat:'人際邊界練習室',rel:['同事','朋友'],t:'不想幫忙，怎麼拒絕才不會一直愧疚？',min:7,
+a:'愧疚感代表你在乎這段關係，不代表拒絕是錯的。用「肯定對方＋說明限制＋提供替代」三段式句型，例如：「謝謝你想到我，這週我真的排不出時間，下週二之後可以幫你看一部分。」',
+s:[['愧疚是一種訊號，不是判決','當你習慣照顧別人的感受，說「不」會觸發「我是不是很自私」的念頭。但界線的意思是：你清楚自己能給多少，而不是不再付出。'],
+['三段式拒絕句型','肯定：「謝謝你信任我。」限制：「我手上的報告週五要交，沒辦法再接新的事。」替代：「如果只是幫你看結構，我週末可以花 20 分鐘。」'],
+['拒絕之後，感覺還是很差','這很正常。給自己一點時間，提醒自己：對方的情緒由對方負責。大部分的關係，都比我們想像中更經得起一次「不」。']],
+f:[['拒絕主管也可以用這個句型嗎？','可以，但把重點放在「優先順序」：「這兩件事都很重要，您希望我先完成哪一件？」'],['如果對方生氣了呢？','你可以理解對方的失望，同時不收回決定：「我知道這讓你很困擾，但我這次真的沒辦法。」']]},
+{id:'what-is-overthinking',cat:'情緒內耗研究所',rel:['自己'],t:'什麼是情緒內耗？五個常見訊號',min:5,
+a:'情緒內耗是指把大量心力花在反覆擔心、自我懷疑和揣測別人，導致什麼都還沒做就覺得很累。常見訊號包括：反覆回想對話、做決定前過度徵詢意見、很難開口表達需求、容易因小事自責、休息時仍無法放鬆。',
+s:[['為什麼會覺得累','內耗消耗的是注意力。當腦中同時跑著好幾個「如果」，真正要做的事就分不到力氣。'],['第一步：為它命名','當你發現自己又在反芻，試著在心裡說：「我現在在內耗。」命名能讓你從感受裡退後一步。']],f:[]},
+{id:'family-boundary',cat:'人際邊界練習室',rel:['家人'],t:'跟家人設界線，是不孝嗎？',min:6,
+a:'不是。界線是讓關係能長久走下去的方式。你可以愛家人，同時清楚表達哪些事你願意配合、哪些事需要自己決定，例如：「我知道你們關心我的工作，但轉職這件事我想自己做決定，做好會跟你們說。」',
+s:[['界線不是推開，而是說清楚','家人之間最常見的衝突，來自「沒說出口的期待」。把期待說清楚，反而能減少猜測和爭吵。'],['從小地方開始練習','先從低風險的事情開始，例如回家的時間、聊天的話題，再慢慢處理重要的決定。']],f:[]},
+{id:'after-hours',cat:'人際邊界練習室',rel:['同事'],t:'下班後還被敲訊息，該怎麼回？',min:4,
+a:'先判斷是否緊急：緊急的事簡短回應並約定處理時間；不緊急的事可以隔天上班再回。也可以主動說明：「我晚上比較少看訊息，急事可以直接打電話給我。」',
+s:[['回覆速度就是在設定期待','每次秒回，都在告訴對方「我隨時都在」。適度延後回覆，是在溫和地重新設定期待。'],['留下緊急聯絡方式','讓對方知道真正緊急時怎麼找到你，能降低你不回訊息時的不安。']],f:[]},
+{id:'replay-fight',cat:'情緒內耗研究所',rel:['伴侶'],t:'吵架後一直反芻對話，怎麼停下來？',min:5,
+a:'反芻是大腦想找出「如果當時怎麼說就好了」。試著把想說的話寫下來，區分哪些是情緒、哪些是需求，再挑一個平靜的時間，用「我覺得…因為我需要…」開啟對話。',
+s:[['寫下來，讓腦袋放下','反覆想的內容，寫下來之後通常只剩三四句話。紙會幫你記住，你就不用一直提醒自己。'],['找出你真正的需求','在每句生氣的話後面，問自己：我其實希望被怎樣對待？']],f:[]},
+{id:'emotional-dump',cat:'關係情境專題',rel:['朋友'],t:'朋友總是找你倒情緒垃圾，可以說累了嗎？',min:5,
+a:'可以。照顧朋友不代表要無限承接。你可以說：「我很想陪你，但我今天狀態也不太好，我們明天再好好聊，好嗎？」誠實說出自己的狀態，是對彼此都負責。',
+s:[['你也有容量','當你已經很累，還勉強陪伴，往往兩個人都得不到真正的支持。'],['陪伴可以有形式','不一定要長時間通話，傳一句「我在」、約定一個聊天時間，也是陪伴。']],f:[]}];
+
+let rel='全部',query='';
+const relBox=$('#rels');
+relBox.innerHTML=RELS.map(r=>`<button class="chip" aria-pressed="${r===rel}" data-r="${r}">${r}</button>`).join('');
+relBox.addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;rel=b.dataset.r;relBox.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.r===rel));renderArts();track('情境篩選',rel)});
+$('#q').addEventListener('input',e=>{query=e.target.value.trim();renderArts()});
+function renderArts(){
+ const list=ARTS.filter(a=>(rel==='全部'||a.rel.includes(rel))&&(!query||(a.t+a.a+a.cat).includes(query)));
+ $('#artList').innerHTML=list.length?list.map(a=>`<button class="art-c" data-id="${a.id}"><span class="tag">${a.cat}</span><h3>${a.t}</h3><p>${a.a.slice(0,52)}…</p><span class="meta">${a.rel.join('・')}｜閱讀 ${a.min} 分鐘</span></button>`).join(''):'<p class="empty">找不到相關文章，試試「拒絕」或「訊息」，或到下方抽一張牌。</p>';
+}
+renderArts();
+$('#artList').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openArt(b.dataset.id)});
+const dlg=$('#dlg');
+function openDlg(html){$('#dlgBody').innerHTML='<button class="x" aria-label="關閉" data-close>✕</button>'+html;dlg.showModal()}
+dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('[data-close]'))dlg.close();const g=e.target.closest('[data-go]');if(g){dlg.close();location.hash=g.dataset.go;track('文章導流',g.dataset.go)}});
+dlg.addEventListener('close',()=>{if(location.hash.startsWith('#read-'))history.replaceState(null,'',' ')});
+function openArt(id){
+ const a=ARTS.find(x=>x.id===id);if(!a)return;
+ openDlg(`<span class="tag">${a.cat}｜${a.rel.join('・')}</span><h2 style="margin-top:8px">${a.t}</h2><p class="note">留白之間編輯室｜閱讀 ${a.min} 分鐘</p>
+ <div class="answer"><b>簡短回答</b>${a.a}</div>
+ ${a.s.map(([h,p])=>`<h3>${h}</h3><p>${p}</p>`).join('')}
+ ${a.f.length?'<h3>常見問題</h3>'+a.f.map(([q,ans])=>`<details class="faq"><summary>${q}</summary><p>${ans}</p></details>`).join(''):''}
+ <div class="q"><b>讀完之後，試試看</b><br>抽一張牌，問問自己在這個情境裡最需要什麼。</div>
+ <div class="row"><button class="btn" data-go="tarot">去抽一張牌</button><button class="btn ghost" data-go="toolbox">看拒絕話術</button></div>
+ <p class="note" style="margin-top:18px">本文為自我照顧參考，不取代專業心理諮商。</p>`);
+ history.replaceState(null,'','#read-'+id);track('閱讀文章',a.t);
+}
+
+/* 塔羅 */
+const SYM={
+moon:'<path d="M58 20a30 30 0 1 0 0 60 24 24 0 1 1 0-60z" fill="#c9a86a"/>',
+lantern:'<rect x="38" y="34" width="24" height="34" rx="6" fill="#c9a86a"/><path d="M50 18v16M42 72h16" stroke="#2f4a3f" stroke-width="4"/>',
+inf:'<path d="M30 50c0-14 18-14 20 0s20 14 20 0-18-14-20 0-20 14-20 0z" fill="none" stroke="#c9a86a" stroke-width="6"/>',
+cups:'<path d="M26 40h20l-4 22h-12zM54 40h20l-4 22h-12z" fill="#c9a86a"/><path d="M46 44q4 10 8 0" stroke="#8fae9c" stroke-width="3" fill="none"/>',
+star:'<path d="M50 18l7 23 23 9-23 9-7 23-7-23-23-9 23-9z" fill="#c9a86a"/>',
+pillars:'<rect x="28" y="24" width="12" height="52" fill="#2f4a3f"/><rect x="60" y="24" width="12" height="52" fill="#c9a86a"/><circle cx="50" cy="46" r="6" fill="#8b7bb8"/>',
+two:'<circle cx="42" cy="50" r="16" fill="none" stroke="#c9a86a" stroke-width="5"/><circle cx="58" cy="50" r="16" fill="none" stroke="#8b7bb8" stroke-width="5"/>',
+crown:'<path d="M26 66V34l12 14 12-18 12 18 12-14v32z" fill="#c9a86a"/>',
+swords:'<path d="M28 74L72 26M72 74L28 26" stroke="#2f4a3f" stroke-width="5"/><circle cx="50" cy="50" r="8" fill="#c9a86a"/>',
+four:'<g fill="#c9a86a"><path d="M20 58h14l-3 14h-8zM38 58h14l-3 14h-8zM56 58h14l-3 14h-8z"/></g><path d="M66 26h14l-3 14h-8z" fill="#8b7bb8"/>',
+fool:'<circle cx="66" cy="30" r="10" fill="#c9a86a"/><path d="M18 74h34l10-14" stroke="#2f4a3f" stroke-width="4" fill="none"/><path d="M40 60l8-16 8 16" stroke="#8b7bb8" stroke-width="4" fill="none"/>',
+sun:'<circle cx="50" cy="50" r="15" fill="#c9a86a"/><path d="M50 20v10M50 70v10M20 50h10M70 50h10M29 29l7 7M64 64l7 7M71 29l-7 7M36 64l-7 7" stroke="#c9a86a" stroke-width="4"/>',
+hanged:'<path d="M30 20h40M50 20v16" stroke="#2f4a3f" stroke-width="4"/><path d="M34 38h32L50 76z" fill="#c9a86a"/><circle cx="50" cy="48" r="5" fill="#8b7bb8"/>',
+scales:'<path d="M50 22v54M28 32h44M38 76h24" stroke="#2f4a3f" stroke-width="4"/><path d="M18 54a10 6 0 0 0 20 0zM62 54a10 6 0 0 0 20 0z" fill="#c9a86a"/><path d="M28 32l-10 22M28 32l10 22M72 32l-10 22M72 32l10 22" stroke="#c9a86a" stroke-width="2"/>',
+twocups:'<path d="M22 44h20l-4 22h-12zM58 44h20l-4 22h-12z" fill="#c9a86a"/><path d="M44 34c0-6 6-8 6-2 0-6 6-4 6 2 0 5-6 9-6 9s-6-4-6-9z" fill="#8b7bb8"/>',
+wands:'<g stroke="#c9a86a" stroke-width="4"><path d="M24 24v54M34 24v54M44 24v54M56 24v54M66 24v54M76 24v54"/></g><path d="M18 40h64" stroke="#2f4a3f" stroke-width="3"/>'};
+/* [名稱, 英文, 圖示, 關鍵字, 解讀, 給你的一句話, 反思問題, 小練習] */
+const CARDS=[
+['月亮','The Moon','moon','不確定與想像','月光下的路看不太清楚，影子也容易被放大。當你和對方之間有些話沒說清楚，心很自然會替空白補上劇情，而且常常是最讓人不安的那一種。這不代表你想太多，而是因為你很在乎這段關係。月亮想溫柔地提醒你：在看清楚之前，先不急著相信最壞的版本。','你的不安是在乎的證明，不是你的錯。慢慢來，答案會像天亮一樣，一點一點變清楚。','你現在擔心的事，有多少是已經確定的事實，有多少是自己的猜想？','拿一張紙分成兩欄，左邊寫「我知道的事實」，右邊寫「我的猜測」，各寫三點，看看哪一邊比較長。'],
+['隱者','The Hermit','lantern','獨處與內省','隱者提著一盞小燈，離開熱鬧的人群，走到安靜的地方。他不是在逃避，而是想聽清楚自己的聲音。也許你最近一直在回應別人的期待，忙著照顧每個人的感受，卻很少停下來問問自己好不好。暫時退後一步不是冷漠，而是讓自己重新充電。','給自己一點安靜的時間，是很溫柔的事。你也值得被自己好好陪伴。','如果暫時不用回應任何人，你最想對自己說什麼？','今天找 15 分鐘把手機調成勿擾，只做一件讓自己放鬆的事，例如散步、泡杯茶，或聽一首喜歡的歌。'],
+['力量','Strength','inf','溫柔的堅定','牌面上的人輕輕撫著獅子，沒有用力壓制，卻讓獅子安靜了下來。真正的力量不是大聲或強硬，而是在溫柔之中，仍然守得住自己。你可以很體貼，同時也說「這次不行」；可以理解對方，同時照顧自己的界線。這兩件事從來都不衝突。','你比自己以為的更有力量。說出真實的想法，不會讓你變成壞人。','有沒有哪件事，你其實很想說「不」，卻一直說不出口？','試著用「我很願意……，但這次我沒辦法……」的句型，先在備忘錄裡寫下來，或對著鏡子練習說一次。'],
+['節制','Temperance','cups','給予與接受的平衡','天使把水在兩只杯子之間慢慢倒來倒去，讓兩邊都保持剛剛好。關係也是這樣，需要流動，而不是一直只有一方在付出。如果你最近覺得有點累、心裡有點空，也許不是你不夠好，而是你給出去的太多，留給自己的太少。','照顧別人之前，記得也替自己的杯子加點水。你的需要同樣重要。','在這段關係裡，你付出的和收到的，現在感覺平衡嗎？','列出這週你為別人做的三件事，再列出你為自己做的三件事；如果第二欄寫不滿，今天就替它補上一件。'],
+['星星','The Star','star','希望與修復','風雨過後，夜空裡出現一顆安靜的星星。它不吵，也不急，只是穩穩地亮著。星星代表療癒，以及慢慢恢復的希望。不管這段關係最近讓你多疲憊，你都已經走過了很多不容易的時刻，而那些經驗正在默默累積成你的力量。','你已經做得很好了。就算今天只是好好休息，也是在往前走。','回想一下，什麼時候你曾經覺得自己被好好理解？那時候發生了什麼？','寫一句感謝自己的話，例如「謝謝你一直這麼努力」，設成手機桌布或存進備忘錄。'],
+['女祭司','The High Priestess','pillars','直覺與內在聲音','女祭司安靜地坐在兩根柱子之間，她知道很多事，只是不急著說出口。這張牌提醒你：其實你心裡早就有感覺了，只是外面的聲音太多，讓你不太敢相信自己。那種說不上來的不舒服、胸口緊緊的感覺，都是值得被聽見的訊號。','你的感受是真實的，不需要別人同意才算數。試著多相信自己一點點。','在你答應或回應對方之前，身體或心裡其實已經先告訴你什麼了？','下次有人提出請求時，先停三秒，問問自己：「我真的想嗎？」再決定怎麼回答。'],
+['戀人','The Lovers','two','選擇與價值','戀人牌不只關於愛情，更關於選擇。每一次你說「好」，其實也是在對另一件事說「不」。這張牌邀請你看看：最近的選擇，是出於你真心在乎的事，還是因為害怕讓別人失望？兩種都很正常，重要的是，你知道自己為什麼這樣選。','你有權利為自己做選擇。選擇自己，不等於辜負別人。','你最近做的某個決定，是為了自己，還是為了不讓別人失望？','寫下你在關係裡最在乎的三個價值，例如誠實、尊重、自由，下次做決定時拿出來對照看看。'],
+['皇帝','The Emperor','crown','結構與界線','皇帝坐在穩固的王座上，代表清楚的規則和可靠的結構。在人際關係裡，界線就像一道溫和的圍籬，不是要把人推開，而是讓別人知道怎麼好好對待你。當你把界線說清楚，關係反而能少一點猜測，也少一點委屈。','設下界線，是在保護你們能長久走下去的空間。你值得被好好尊重。','在這段關係裡，你可以接受的範圍在哪裡？哪裡是你的底線？','打開「人際邊界練習卡」，寫下一個讓你不舒服的情境，以及你想說出口的一句話。'],
+['寶劍二','Two of Swords','swords','猶豫與迴避','牌中的人蒙著眼睛，雙手交叉握著兩把劍，像是暫時不想做決定。猶豫其實很正常，因為兩邊都有你在乎的東西。只是當一件事被擱著太久，心也會一直懸在半空中，悄悄消耗你的力氣。','不用一次就想出完美的答案。往前邁出一小步，也是很勇敢的事。','你一直放在心上、遲遲還沒做的那個決定，是什麼？','把兩個選項「最擔心的事」和「可能的好處」各寫一行，看看哪一個你比較能承擔。'],
+['聖杯四','Four of Cups','four','疲憊與倦怠','牌中的人坐在樹下，看著眼前的三只杯子，卻沒注意到旁邊有人遞來第四只。當心很累的時候，我們很容易什麼都提不起勁，連身邊的善意也看不見。這不是你不知感恩，而是你真的需要休息了。','累了就休息，不需要為此感到抱歉。你不用一直撐著。','有哪些支持或善意，是你已經擁有，最近卻沒有注意到的？','傳一則訊息給一位讓你感到安心的人，不用說什麼大事，一句「最近想到你」就很好。'],
+['愚者','The Fool','fool','新的開始與勇氣','愚者帶著輕便的行囊，懷著好奇往前走。他不是不知道有風險，而是願意給新的可能一個機會。也許你一直想在關係裡試試不同的相處方式，例如說出真心話、拒絕一次，或主動修補，卻擔心自己做不好。愚者提醒你：第一次本來就不需要完美。','願意嘗試，本身就是一種勇氣。你可以邊走邊學。','在這段關係裡，有什麼是你一直想試試看，卻還沒踏出第一步的？','挑一件最小、最不可怕的改變，今天就試一次，結束後替自己記下一句感想。'],
+['太陽','The Sun','sun','被看見與溫暖','太陽毫不保留地照亮一切，帶來溫暖和安全感。這張牌提醒你，你也值得在關係裡被看見、被肯定，不需要一直把自己縮得很小。你的想法、喜好和情緒，都有被好好表達的位置。','你本來的樣子就很好，不需要變得更完美才值得被喜歡。','在這段關係裡，有什麼關於你的部分，是你希望對方更了解的？','寫下三個你喜歡自己的地方，挑一個，今天試著讓身邊的人看見。'],
+['倒吊人','The Hanged Man','hanged','暫停與換個角度','倒吊人倒掛在樹上，神情卻很平靜。他用一個不一樣的角度看世界，因此發現了原本看不到的東西。當一段關係卡住的時候，也許需要的不是更用力，而是先停下來，從對方或旁觀者的位置重新看一次。','停下來不是落後，而是讓自己看得更清楚。給這件事一點時間吧。','如果你是一位旁觀的好朋友，你會怎麼看待你和對方之間發生的事？','試著用第三人稱寫下這件事，例如「她覺得……，因為……」，寫完再讀一次，看看有沒有新的發現。'],
+['正義','Justice','scales','公平與誠實面對','正義手持天秤，象徵公平與誠實。這張牌不是要評斷誰對誰錯，而是邀請你誠實看看：在這件事裡，你是不是承擔了一些不屬於你的責任？又有哪些部分，是你可以好好面對的？把責任放回它該在的位置，心會輕鬆很多。','你不需要為每個人的情緒負責。對自己公平，也是一種善良。','在這件事裡，哪些是你的責任，哪些其實是對方需要自己面對的？','畫一條線，左邊寫「我可以負責的」，右邊寫「不屬於我的」，把放在心上的事一件一件分好。'],
+['聖杯二','Two of Cups','twocups','互相理解的連結','兩個人各自舉起杯子，彼此對望。這張牌代表平等、互相尊重的連結。好的關係不是比誰犧牲得多，而是雙方都願意說出真實的感受，也願意聽對方說。如果你們最近有些誤會，也許可以從一次真誠的對話開始。','真誠的溝通，往往比想像中更能拉近距離。你值得一段雙向的關係。','你希望對方怎麼理解你？你又願意怎麼理解對方？','用「我覺得……，因為我需要……」的句型，寫下一句想對對方說的話，等準備好的時候再說出口。'],
+['權杖九','Nine of Wands','wands','疲憊中的堅持','牌中的人倚著權杖，身上帶著傷，卻還守在自己的位置上。這張牌在說：你已經撐了很久，也因為過去的經驗，變得比較小心、比較防備。這些都是你保護自己的方式，不需要責怪自己。只是也別忘了，你不一定要一個人扛。','你已經撐得夠久了。允許自己被幫忙，不代表你不夠堅強。','你現在一個人默默扛著的事，有沒有哪一部分可以請別人一起分擔？','想一位你信任的人，跟他說一件最近讓你疲憊的事；如果需要更多支持，也可以參考頁尾的求助資源。']];
+const NUM={'月亮':'XVIII','隱者':'IX','力量':'VIII','節制':'XIV','星星':'XVII','女祭司':'II','戀人':'VI','皇帝':'IV','寶劍二':'寶劍 II','聖杯四':'聖杯 IV','愚者':'0','太陽':'XIX','倒吊人':'XII','正義':'XI','聖杯二':'聖杯 II','權杖九':'權杖 IX'};
+const TOPICS=['朋友','同事','伴侶','家人','自己'];
+const EXAMPLES=[['朋友','朋友已讀不回，我一直在想是不是自己說錯話'],['同事','同事又把工作丟給我，我不知道怎麼拒絕'],['伴侶','另一半最近很冷淡，我不敢開口問'],['家人','家人一直催我換一份穩定的工作'],['自己','最近好累，卻還是一直答應別人的請求']];
+const SPREADS={1:{name:'一張牌｜今日指引',desc:'一張牌、一個提問、一個小練習，適合想快速整理心情的時候。',pos:['今天給你的指引']},
+3:{name:'三張牌｜關係牌陣',desc:'從「我的感受」「關係中需要被看見的事」「我可以做的一步」三個角度，好好看一件事。',pos:['我現在的感受','這段關係需要被看見的事','我可以溫柔做的一步']}};
+const STEPS=['選擇主題','洗牌抽牌','閱讀解讀','回答反思','採取行動','分享／訂閱'];
+/* 抽牌紀錄：存在這台裝置的瀏覽器，抽過的牌在全部遇過之前不會再出現 */
+const HKEY='between-us-draws';
+let hist=[];
+try{hist=JSON.parse(localStorage.getItem(HKEY)||'[]').filter(h=>Number.isInteger(h.i)&&h.i>=0&&h.i<CARDS.length)}catch(e){hist=[]}
+const saveHist=()=>{try{localStorage.setItem(HKEY,JSON.stringify(hist.slice(-200)))}catch(e){}};
+const roundSeen=()=>{const s=new Set();for(const h of hist){if(h.r)s.clear();s.add(h.i)}return s};
+function drawCard(){
+ const seen=roundSeen(),recent=new Set(hist.slice(-4).map(h=>h.i));
+ let pool=CARDS.map((_,i)=>i).filter(i=>!seen.has(i)&&!recent.has(i)),reset=false;
+ if(!pool.length){pool=CARDS.map((_,i)=>i).filter(i=>!recent.has(i));reset=true}
+ const i=pool[Math.floor(Math.random()*pool.length)];
+ const d=new Date();hist.push({i,d:d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(),r:reset||undefined});saveHist();
+ return CARDS[i];
+}
+const BACK='<svg viewBox="0 0 200 320" aria-hidden="true"><rect x="3" y="3" width="194" height="314" rx="14" fill="url(#cbBg)" stroke="#c9a86a" stroke-width="3"/><rect x="15" y="15" width="170" height="290" rx="8" fill="none" stroke="#c9a86a" stroke-opacity=".55"/><g fill="#e3c88f"><path d="M100 26l6 9-6 9-6-9z"/><path d="M100 276l6 9-6 9-6-9z"/><circle cx="46" cy="70" r="2"/><circle cx="156" cy="96" r="1.6"/><circle cx="60" cy="236" r="1.6"/><circle cx="150" cy="250" r="2"/><circle cx="40" cy="160" r="1.2"/><circle cx="164" cy="190" r="1.2"/></g><circle cx="100" cy="160" r="50" fill="none" stroke="#c9a86a" stroke-opacity=".7" stroke-dasharray="2 5"/><path d="M114 128a32 32 0 1 0 0 58 26 26 0 1 1 0-58z" fill="#cfc4e8"/><path d="M100 222c0-14 1-22 0-32" stroke="#8fae9c" stroke-width="2.5" fill="none"/><ellipse cx="93" cy="206" rx="7" ry="3" fill="#8fae9c" transform="rotate(-30 93 206)"/><ellipse cx="107" cy="200" rx="7" ry="3" fill="#8fae9c" transform="rotate(30 107 200)"/></svg>';
+function front(c){return `<svg viewBox="0 0 200 320" role="img" aria-label="${c[0]}，${c[1]}"><rect x="3" y="3" width="194" height="314" rx="14" fill="url(#tcPaper)" stroke="#2f4a3f" stroke-width="5"/><rect x="14" y="14" width="172" height="292" rx="9" fill="none" stroke="#c9a86a" stroke-width="1.5"/><text x="100" y="46" text-anchor="middle" font-size="17" fill="#a8834a" font-family="Georgia,serif" letter-spacing="2">${NUM[c[0]]||''}</text><circle cx="100" cy="150" r="66" fill="url(#tcGlow)"/><circle cx="100" cy="150" r="54" fill="none" stroke="#c9a86a" stroke-dasharray="2 4"/><g transform="translate(50,100)">${SYM[c[2]]}</g><g fill="#c9a86a"><circle cx="40" cy="80" r="1.6"/><circle cx="162" cy="96" r="1.4"/><circle cx="46" cy="214" r="1.4"/><circle cx="156" cy="206" r="1.8"/></g><rect x="34" y="236" width="132" height="40" rx="20" fill="#2f4a3f"/><text x="100" y="263" text-anchor="middle" font-size="20" font-weight="700" fill="#f3ebda">${c[0]}</text><text x="100" y="297" text-anchor="middle" font-size="12" fill="#62538c">${c[1]}</text></svg>`}
+let st={step:0,topic:null,spread:1,about:'',cards:[],busy:false};
+function stepper(){$('#steps').innerHTML=STEPS.map((s,i)=>`<li class="${i===st.step?'on':i<st.step?'done':''}">${i+1}. ${s}</li>`).join('')}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function render(){
+ stepper();const S=$('#stage');S.classList.toggle('draw',st.step===1);
+ if(st.step===0){S.innerHTML=`<h3>選一個主題，並想著你和對方最近發生的一件事</h3>
+ <p class="note" style="font-size:15px">可以是一次讓你在意的對話、一個說不出口的請求，或一直放在心上的問題。想得越具體，牌卡帶給你的提問就越貼近你。</p>
+ <label for="about" class="lbl">（選填）用一句話寫下那件事</label>
+ <textarea id="about" style="min-height:64px" maxlength="120" placeholder="只會留在你的瀏覽器裡，不會被傳送出去。">${esc(st.about)}</textarea>
+ <p class="note" style="margin:10px 0 6px">不知道怎麼寫？點一個情境開始：</p>
+ <div class="row" style="margin-top:0">${EXAMPLES.map((x,i)=>`<button class="chip ex" data-ex="${i}">${x[1]}</button>`).join('')}</div>
+ <p class="lbl" style="margin-top:22px">這件事和誰有關？</p>
+ <div class="row" style="margin-top:0">${TOPICS.map(t=>`<button class="chip" data-topic="${t}" aria-pressed="${st.topic===t}">${t}</button>`).join('')}</div>
+ <p class="lbl" style="margin-top:22px">想怎麼抽？</p>
+ <div class="spreads">${[1,3].map(n=>`<button class="spread" data-spread="${n}" aria-pressed="${st.spread===n}"><span class="mini-backs">${BACK.repeat(n)}</span><b>${SPREADS[n].name}</b><span>${SPREADS[n].desc}</span></button>`).join('')}</div>
+ <div class="row" style="margin-top:22px"><button class="btn" data-start>開始洗牌</button></div>`;return}
+ if(st.step===1){
+  const n=st.spread,N=16;
+  const who=st.topic==='自己'?'自己':st.topic;
+  S.innerHTML=`<h3>閉上眼睛，回想你和${who}最近發生的那件事或那個問題</h3>
+  <p class="note" style="font-size:15px">深呼吸三次，想想它帶給你的感覺。準備好之後，從牌陣中憑直覺選 ${n} 張牌。</p>
+  <div class="fan stack" id="fan">${Array.from({length:N},(_,i)=>{const r=-36+i*72/(N-1);return `<button class="fc" data-fc="${i}" aria-label="牌陣中的第 ${i+1} 張牌" style="--r:${r.toFixed(1)}deg;--sx:${Math.round(Math.random()*120-60)}px;--sy:${Math.round(Math.random()*40)}px;--sr:${Math.round(Math.random()*40-20)}deg" disabled>${BACK}</button>`}).join('')}</div>
+  <p class="hint" id="hint">洗牌中…</p>
+  <div class="slots">${SPREADS[n].pos.map((p,i)=>`<div class="slot"><div class="box${i===0?' next':''}" id="slot${i}"></div><span>${n>1?`${i+1}. `:''}${p}</span></div>`).join('')}</div>
+  <div class="row" id="flipRow" style="justify-content:center" hidden><button class="btn gold" data-next>看看牌想對你說什麼</button></div>
+  <p class="hint small">塔羅在這裡是象徵式的提問工具，不做預言。</p>`;
+  st.cards=[];st.busy=true;
+  setTimeout(()=>{const f=$('#fan');if(!f)return;f.classList.remove('stack');setTimeout(()=>{st.busy=false;f.querySelectorAll('.fc').forEach(b=>b.disabled=false);$('#hint').textContent=n>1?'請選第 1 張牌：我現在的感受':'請憑直覺選一張牌'},reduce?0:700)},reduce?0:900);
+  return}
+ const cs=st.cards,n=cs.length,last=cs[n-1],mid=cs[Math.min(1,n-1)];
+ const ctx=st.topic==='自己'?'和自己相處時，':`在和${st.topic}的關係裡，`;
+ const reading=cs.map((c,i)=>`<div class="pos">${n>1?`<span class="tag">位置 ${i+1}｜${SPREADS[3].pos[i]}</span>`:`<span class="tag">${c[3]}</span>`}<h3 style="margin-top:6px">${c[0]}｜${c[1]}</h3>${n>1?`<p class="note" style="margin:-4px 0 8px">${c[3]}</p>`:''}<p>${c[4]}</p></div>`).join('');
+ let right=`${st.about?`<p class="note">你想著的事：${esc(st.about)}</p>`:''}${reading}<div class="q" style="background:var(--lav)"><b>給你的一句話</b><br>${last[5]}</div>`;
+ if(st.step===2)right+=`<button class="btn" data-next>回答反思問題</button>`;
+ if(st.step>=3)right+=`<div class="q"><b>反思問題</b><br>${ctx}${mid[6]}</div>`;
+ if(st.step===3)right+=`<textarea id="refl" placeholder="寫給自己看就好，不會被傳送出去。"></textarea><div class="row"><button class="btn" data-next>寫好了，下一步</button><button class="btn ghost" data-next>先跳過</button></div>`;
+ if(st.step>=4)right+=`<div class="q"><b>今天的小練習</b><br>${last[7]}</div>`;
+ if(st.step===4)right+=`<div class="row"><button class="btn" data-tool>打開練習卡</button><button class="btn ghost" data-next>完成，下一步</button></div>`;
+ if(st.step===5)right+=`<p><b>把這次的牌分享給也需要的人，或訂閱每週反思提醒。</b></p><div class="row"><button class="btn" data-share>複製分享文字</button><a class="btn ghost" href="#newsletter" role="button">訂閱電子報</a><button class="btn ghost" data-again>再抽一次</button></div>`;
+ S.innerHTML=n>1?`<div class="trio">${cs.map((c,i)=>`<figure><div class="tcard">${front(c)}</div><figcaption>${i+1}. ${SPREADS[3].pos[i]}</figcaption></figure>`).join('')}</div><div class="reading">${right}</div>`:`<div class="result"><div class="tcard big">${front(last)}</div><div>${right}</div></div>`;
+}
+function pick(b){
+ if(st.busy||b.classList.contains('gone'))return;
+ const n=st.spread,k=st.cards.length;if(k>=n)return;
+ b.classList.add('gone');b.disabled=true;
+ const c=drawCard();st.cards.push(c);
+ const box=$('#slot'+k);box.classList.remove('next');box.innerHTML=`<div class="flip"><div class="bk">${BACK}</div><div class="fr">${front(c)}</div></div>`;
+ const nx=$('#slot'+(k+1));if(nx)nx.classList.add('next');
+ if(k+1<n){$('#hint').textContent=`請選第 ${k+2} 張牌：${SPREADS[n].pos[k+1]}`;return}
+ st.busy=true;$('#hint').textContent='翻牌中…';
+ $('#fan').querySelectorAll('.fc').forEach(x=>x.disabled=true);
+ st.cards.forEach((_,i)=>setTimeout(()=>{const f=$('#slot'+i+' .flip');if(f)f.classList.add('on')},(reduce?0:450)+i*(reduce?0:550)));
+ setTimeout(()=>{$('#hint').textContent=n>1?'三張牌都翻開了。':'牌翻開了。';$('#flipRow').hidden=false;st.busy=false;track('塔羅完成（閱讀結果）',st.cards.map(c=>c[0]).join('、'))},(reduce?50:450+n*550+500));
+}
+$('#stage').addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ const ab=$('#about');if(ab)st.about=ab.value.trim().slice(0,120);
+ if(t.dataset.ex){const x=EXAMPLES[+t.dataset.ex];st.about=x[1];st.topic=x[0]}
+ else if(t.dataset.topic)st.topic=t.dataset.topic;
+ else if(t.dataset.spread)st.spread=+t.dataset.spread;
+ else if('start' in t.dataset){if(!st.topic){toast('先選一個主題，這件事和誰有關？');return}st.step=1;track('塔羅開始',st.topic+'・'+st.spread+'張');render();$('#tarot').scrollIntoView({block:'start'});return}
+ else if(t.dataset.fc!==undefined){pick(t);return}
+ else if('next' in t.dataset){st.step++;if(st.step===4)track('反思完成');if(st.step===2){render();$('#tarot').scrollIntoView({block:'start'});return}}
+ else if('tool' in t.dataset){track('點擊反思工具',st.cards.map(c=>c[0]).join('、'));openCard(st.cards.some(c=>c[0]==='皇帝')?1:0);return}
+ else if('share' in t.dataset){const txt=`我今天在「留白之間」抽到「${st.cards.map(c=>c[0]).join('、')}」：${st.cards[st.cards.length-1][5]} 你也來抽一張牌，聽聽自己真正的聲音。`;navigator.clipboard?.writeText(txt).then(()=>toast('已複製分享文字'),()=>toast('無法複製，請手動選取'));track('分享');return}
+ else if('again' in t.dataset){st={step:0,topic:st.topic,spread:st.spread,about:'',cards:[],busy:false}}
+ render();
+});
+render();
+
+/* 工具箱 */
+const TOOLS={
+'同事':[['同事臨時請你幫忙做他的工作','謝謝你想到我，不過我今天手上的進度很滿，可能沒辦法接。你可以問問看小陳？','這次我沒辦法幫忙，我需要先把自己的工作完成。'],['下班後被拉進討論','我現在下班了，明天早上十點前回覆你可以嗎？','非緊急的事情我會在上班時間處理，急事請直接打給我。'],['被要求參加不想去的聚餐','謝謝邀請！這次我先不參加，下次午餐再一起吃。','我這週需要休息，這次就不去了。']],
+'朋友':[['朋友想借錢','我知道你現在很辛苦，但我自己的預算也很緊，沒辦法借你。要不要一起想想其他辦法？','我有一個原則是不跟朋友有金錢往來，希望你能理解。'],['不想參加週末的團體活動','謝謝你們揪我！這週末我想留給自己休息，玩得開心，記得分享照片給我。','這次我不去，不是因為你們，是我需要一點自己的時間。'],['朋友深夜一直傳訊息訴苦','我很想陪你，但我現在真的很累了，我們明天中午再好好聊好嗎？','我現在沒有力氣好好聽你說，明天我再打給你。']],
+'伴侶':[['需要一個人的時間','我今晚想自己待一下，不是因為生氣，是我需要充電。明天想跟你一起吃早餐。','我需要一些獨處的時間，這和我們的感情沒有關係。'],['不想被查看手機','我知道你是想有安全感，我們可以聊聊讓你不安的是什麼，但我希望手機是我自己的空間。','我不習慣被查看手機，這是我的界線。'],['對方情緒化時','我想好好聽你說，但我們都冷靜一下，半小時後再聊好嗎？','你這樣大聲說話我沒辦法溝通，我們晚點再談。']],
+'家人':[['被追問工作或感情','我知道你們關心我，這件事我還在想，想清楚了會主動跟你們說。','這是我想自己決定的事，謝謝你們尊重我。'],['被要求每週都回家','我很想回家陪你們，但最近工作比較忙，改成每兩週回去一次，平常我多打電話好嗎？','這段時間我沒辦法每週回去，我們一起找一個適合的頻率。'],['被拿來跟別人比較','我知道你希望我更好，但被比較會讓我很難過，可以多問問我最近過得怎麼樣嗎？','請不要拿我跟別人比較，這讓我很不舒服。']]};
+let tRel='同事';
+function renderTools(){
+ $('#relTabs').innerHTML=Object.keys(TOOLS).map(r=>`<button class="chip" role="tab" aria-selected="${r===tRel}" aria-pressed="${r===tRel}" data-t="${r}">${r}</button>`).join('');
+ $('#scripts').innerHTML=TOOLS[tRel].map(([s,soft,firm])=>`<div class="script"><h3>${s}</h3><div class="say"><em>溫和版</em><span>${soft}</span><button class="copy" data-c="${esc(soft)}">複製</button></div><div class="say"><em>堅定版</em><span>${firm}</span><button class="copy" data-c="${esc(firm)}">複製</button></div></div>`).join('');
+}
+$('#relTabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){tRel=b.dataset.t;renderTools();track('工具箱切換',tRel)}});
+$('#scripts').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;navigator.clipboard?.writeText(b.dataset.c).then(()=>toast('已複製句子'),()=>toast('無法複製，請手動選取'));track('複製話術',tRel)});
+renderTools();
+
+/* 練習卡 */
+const PC=[
+['情緒紀錄表','每天三分鐘，記下事件、感受和身體反應，慢慢看見自己的情緒模式。',['今天發生了什麼事？','我當下的感受是？（可以不只一個）','身體有什麼反應？','我需要的是什麼？']],
+['人際邊界練習卡','寫下你的可接受範圍和底線，下一次遇到時就不用臨場慌張。',['讓我不舒服的情境是：','我可以接受的程度是：','我的底線是：','我想練習說的一句話：']],
+['塔羅反思日記','把每次抽牌的感受記下來，一個月後回頭看，會發現自己的變化。',['今天抽到的牌：','它讓我想到的事：','反思問題的回答：','我完成的小練習：']]];
+$('#pcards').innerHTML=PC.map((p,i)=>`<div class="pcard"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>${p[0]}</h3><p class="note" style="font-size:15px">${p[1]}</p><div class="row" style="margin-top:auto"><button class="btn" data-pc="${i}">線上填寫</button></div></div>`).join('');
+$('#pcards').addEventListener('click',e=>{const b=e.target.closest('[data-pc]');if(b)openCard(+b.dataset.pc)});
+function openCard(i){
+ const p=PC[i];track('開啟練習卡',p[0]);
+ openDlg(`<span class="tag">留給自己的練習</span><h2 style="margin-top:8px">${p[0]}</h2><p class="note">${p[1]}</p>${p[2].map((q,j)=>`<label style="display:block;margin-top:14px"><b>${q}</b><textarea id="pc${i}-${j}"></textarea></label>`).join('')}
+ <div class="row"><button class="btn" id="pcCopy">複製我的紀錄</button><button class="btn ghost" data-go="newsletter">訂閱以下載完整版</button></div><p class="note" style="margin-top:12px">內容只留在你的瀏覽器，不會傳送出去。</p>`);
+ $('#pcCopy').onclick=()=>{const txt=p[0]+'\n'+p[2].map((q,j)=>q+' '+$('#pc'+i+'-'+j).value).join('\n');navigator.clipboard?.writeText(txt).then(()=>toast('已複製'),()=>toast('無法複製'))};
+}
+
+$('#sub').addEventListener('submit',e=>{e.preventDefault();$('#subMsg').textContent='謝謝你！（原型展示：正式上線後，第一封每週反思信會寄到 '+$('#email').value+'。）';track('電子報訂閱');$('#email').value=''});
+document.querySelectorAll('.zone[data-cat]').forEach(z=>z.addEventListener('click',()=>{query=z.dataset.cat.slice(0,2);$('#q').value=query;renderArts()}));
+const route=()=>{const h=location.hash.slice(1);if(h.startsWith('read-'))openArt(h.slice(5))};
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
